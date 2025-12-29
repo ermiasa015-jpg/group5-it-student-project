@@ -2,7 +2,7 @@ Library Management System (LMS)
 ​This project is a C++ based Library Management System developed as a group assignment for our 2nd-year IT program.
   ​Project Overview
 ​The system is designed to automate the basic operations of a library, including managing student records and tracking borrowed resources. It demonstrates the application of Object-Oriented Programming (OOP) principles in C++.
-​Group Members      id.no
+​Group Members and id.no
 esubalew tsehayye  170504,
 emebet hailemikael 170520,
 ​Ermias abebe       170560,
